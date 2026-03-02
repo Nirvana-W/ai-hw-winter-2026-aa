@@ -1,0 +1,17 @@
+Testing mlp
+Clean Accuracy: 0.9756
+FGSM ASR: 0.9971
+PGD ASR: 1.0000
+MI-FGSM ASR: 1.0000
+
+Testing cnn
+Clean Accuracy: 0.9889
+FGSM ASR: 0.8793
+PGD ASR: 1.0000
+MI-FGSM ASR: 0.9992
+
+Testing transformer
+Clean Accuracy: 0.9102
+FGSM ASR: 0.9922
+PGD ASR: 1.0000
+MI-FGSM ASR: 1.0000

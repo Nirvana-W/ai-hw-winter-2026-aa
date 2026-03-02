@@ -1,0 +1,8 @@
+# Ignore AI folder
+ai/
+data/
+
+# Ignore Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
